@@ -9,4 +9,4 @@ def evaluate_age(age):
 
     return message
 
-evaluate_age(0)
+print(evaluate_age(0))
