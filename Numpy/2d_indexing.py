@@ -17,3 +17,6 @@ print(stock[:, 1])  # a whole column
 # index inside row to print whole column
 # print(stock{[1, :]}) 
 # index inside row to print whole row
+
+print(stock[:1, 0])
+# index inside row to print whole column but when :N the number of data in an array base on the indexed row
